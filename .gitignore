@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+app/temp/
+app/code/src/__pycache__/
